@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/estilo.css' | relative_url }}">
+</head>
+<body>
+  <div class="franja"></div>
+  <header class="cabecera contenedor">
+    <p class="cintillo"><span>Puebla, México</span><span>Edición diaria</span><span>Finanzas personales · Economía · Consumo</span></p>
+    <a class="marca" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/favicon.svg' | relative_url }}" alt="Ajolote de La Lana" width="54" height="54">
+      <span>La Lana</span>
+    </a>
+    <p class="lema">{{ site.description }}</p>
+  </header>
+  <main class="contenedor">
+    {{ content }}
+  </main>
+  <footer class="contenedor pie">
+    <p><strong>La Lana</strong> es el noticiero de Racha Ajolote, proyecto de la ruta ACTIVATE del reto Culture is Currency · Puebla.</p>
+    <p>Cada nota cita su fuente original. Información educativa, no es asesoría financiera.</p>
+  </footer>
+</body>
+</html>

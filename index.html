@@ -1,0 +1,33 @@
+---
+layout: base
+---
+{% assign entradas = site.pages | where_exp: "p", "p.path contains 'entradas/'" | sort: "date" | reverse %}
+{% assign meses = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," %}
+{% if entradas.size > 0 %}
+{% assign hoy = entradas.first %}
+{% assign mh = hoy.date | date: "%-m" | minus: 1 %}
+<section class="portada">
+  <p class="seccion">Edición más reciente · {{ hoy.date | date: "%-d" }} de {{ meses[mh] }}</p>
+  <a class="principal" href="{{ hoy.url | relative_url }}">
+    <h2>{{ hoy.title }}</h2>
+    {% if hoy.resumen %}<p>{{ hoy.resumen }}</p>{% endif %}
+    <span class="leer">Leer la edición completa →</span>
+  </a>
+</section>
+<section class="archivo">
+  <p class="seccion">Ediciones anteriores</p>
+  {% assign mes_actual = "" %}
+  {% for e in entradas offset: 1 %}
+    {% assign m = e.date | date: "%-m" | minus: 1 %}
+    {% capture etiqueta %}{{ meses[m] }} {{ e.date | date: "%Y" }}{% endcapture %}
+    {% if etiqueta != mes_actual %}
+      {% if mes_actual != "" %}</ul>{% endif %}
+      <h3 class="mes">{{ etiqueta }}</h3>
+      <ul class="lista">
+      {% assign mes_actual = etiqueta %}
+    {% endif %}
+      <li><a href="{{ e.url | relative_url }}"><span class="dia">{{ e.date | date: "%d" }}</span><span class="texto"><strong>{{ e.title }}</strong>{% if e.resumen %}<em>{{ e.resumen }}</em>{% endif %}</span></a></li>
+    {% if forloop.last %}</ul>{% endif %}
+  {% endfor %}
+</section>
+{% else %}<p>Todavía no hay ediciones.</p>{% endif %}

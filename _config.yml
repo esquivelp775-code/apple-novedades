@@ -1,0 +1,18 @@
+title: La Lana
+description: El noticiero de dinero para jóvenes en México. Una edición cada día, con fuentes.
+lang: es-MX
+baseurl: /apple-novedades
+timezone: America/Mexico_City
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - README.md
+  - PLANTILLA.md
+  - INDICE.md
+  - PENDIENTES-ATRASADOS.md
+defaults:
+  - scope:
+      path: "entradas"
+    values:
+      layout: entrada

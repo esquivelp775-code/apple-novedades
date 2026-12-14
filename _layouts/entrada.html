@@ -1,0 +1,17 @@
+---
+layout: base
+---
+<nav class="volver"><a href="{{ '/' | relative_url }}">← Portada</a></nav>
+<article class="edicion">
+  <header class="edicion-cabeza">
+    {% assign meses = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," %}
+    {% assign dias = "domingo,lunes,martes,miércoles,jueves,viernes,sábado" | split: "," %}
+    {% assign m = page.date | date: "%-m" | minus: 1 %}{% assign d = page.date | date: "%w" | plus: 0 %}
+    <p class="fecha">{{ dias[d] }} {{ page.date | date: "%-d" }} de {{ meses[m] }} de {{ page.date | date: "%Y" }}{% if page.nivel %} · <span class="pildora">Finanzas sanas · {{ page.nivel }}</span>{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.resumen %}<p class="bajada">{{ page.resumen }}</p>{% endif %}
+  </header>
+  <div class="cuerpo">
+    {{ content }}
+  </div>
+</article>

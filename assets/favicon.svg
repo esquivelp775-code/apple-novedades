@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240"><rect width="240" height="240" rx="52" fill="#B9E24A"/><g transform="translate(0,8)"><path fill="none" stroke="#1D3312" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M 120 158
+   C 84 158 58 140 58 110
+   C 44 106 28 98 24 84 C 38 82 50 88 60 98
+   C 46 86 36 70 40 56 C 54 62 62 76 66 90
+   C 62 72 66 56 78 48 C 84 62 82 78 78 90
+   C 92 66 148 66 162 90
+   C 158 78 156 62 162 48 C 174 56 178 72 174 90
+   C 178 76 186 62 200 56 C 204 70 194 86 180 98
+   C 190 88 202 82 216 84 C 212 98 196 106 182 110
+   C 182 140 156 158 120 158 Z M 104 124 C 109 131 115 131 120 124 C 125 131 131 131 136 124"/><circle cx="97" cy="108" r="7" fill="#1D3312"/><circle cx="143" cy="108" r="7" fill="#1D3312"/></g></svg>

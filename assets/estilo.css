@@ -1,0 +1,41 @@
+:root{--lima:#B9E24A;--lima-2:#8FBF1F;--suave:#F1F8DC;--marco:#D2E890;--tinta:#3F5A00;--noche:#1D3312;--gris:#6B7066;--linea:#E4E7DC;--papel:#FDFDF8}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--noche);background:var(--papel);line-height:1.65}
+.contenedor{max-width:820px;margin:0 auto;padding:0 20px}
+.franja{height:8px;background:var(--lima);border-bottom:2px solid var(--noche)}
+.cabecera{text-align:center;padding:18px 20px 14px;border-bottom:3px double var(--noche);margin-bottom:26px}
+.cintillo{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin:0 0 12px;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gris);border-bottom:1px solid var(--linea);padding-bottom:8px}
+.marca{display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:var(--noche)}
+.marca span{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(2.4rem,7vw,3.6rem);letter-spacing:-.02em;line-height:1}
+.marca img{border-radius:14px}
+.lema{margin:10px 0 0;font-family:Georgia,serif;font-style:italic;color:var(--tinta)}
+.seccion{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--tinta);border-top:3px solid var(--noche);padding-top:6px;margin:0 0 14px}
+.principal{display:block;text-decoration:none;color:inherit;background:var(--suave);border-left:6px solid var(--lima-2);padding:18px 22px;margin-bottom:34px}
+.principal h2{font-family:Georgia,serif;font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.2;margin:0 0 10px}
+.principal p{margin:0 0 10px;font-size:1.05rem}
+.leer{color:var(--tinta);font-weight:700;font-size:.9rem}
+.mes{font-family:Georgia,serif;text-transform:capitalize;font-size:1.1rem;margin:22px 0 8px}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{border-bottom:1px solid var(--linea)}
+.lista a{display:flex;gap:14px;padding:12px 0;text-decoration:none;color:inherit}
+.lista a:hover strong{text-decoration:underline;text-decoration-color:var(--lima-2)}
+.dia{flex:none;width:42px;font-family:Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--lima-2);line-height:1.1}
+.texto strong{display:block;font-family:Georgia,serif;font-size:1.08rem}
+.texto em{display:block;font-style:normal;color:var(--gris);font-size:.92rem}
+.volver{margin-bottom:12px}.volver a{color:var(--tinta);font-weight:600;text-decoration:none}
+.edicion-cabeza{border-bottom:1px solid var(--noche);padding-bottom:14px;margin-bottom:8px}
+.fecha{margin:0;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta);font-weight:700}
+.pildora{background:var(--noche);color:var(--lima);border-radius:999px;padding:1px 10px;text-transform:none;letter-spacing:0}
+.edicion h1{font-family:Georgia,serif;font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.15;margin:8px 0 10px}
+.bajada{font-family:Georgia,serif;font-size:1.15rem;color:var(--gris);margin:0}
+.cuerpo h2{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta);border-top:3px solid var(--noche);padding-top:6px;margin:30px 0 4px}
+.cuerpo h3{font-family:Georgia,serif;font-size:1.35rem;line-height:1.25;margin:14px 0 6px}
+.cuerpo h2+h3{font-size:1.6rem}
+.cuerpo p{margin:0 0 10px}
+.cuerpo .fuente{font-size:.85rem;color:var(--gris);border-left:3px solid var(--lima);padding-left:10px;margin-bottom:22px}
+.cuerpo .fuente a{color:var(--tinta)}
+.cuerpo a{color:var(--tinta)}
+.cuerpo blockquote{margin:14px 0;background:var(--suave);border-left:6px solid var(--lima-2);padding:10px 16px}
+.pie{color:var(--gris);font-size:.85rem;padding:34px 20px 30px;border-top:3px double var(--noche);margin-top:40px}
+.pie p{margin:0 0 6px}
+@media (max-width:560px){.cintillo span:last-child{display:none}}
