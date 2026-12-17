@@ -4,12 +4,16 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Diciembre 2026
 
+- 17 dic · [Banxico decide hoy su tasa, y se espera que la deje en 6.25%](entradas/2026-12-17.md)
 - 16 dic · [El dólar vuelve a acercarse a los 20 pesos](entradas/2026-12-16.md)
 - 15 dic · [Profeco vigilará precios en comercios del 16 al 31 de diciembre](entradas/2026-12-15.md)
 - 14 dic · [El salario mínimo sube 10.5% en enero de 2027](entradas/2026-12-14.md)
 
 ## Noviembre 2026
 
+- 24 nov · [La inflación sube a 3.96% en la primera mitad de noviembre](entradas/2026-11-24.md)
+- 23 nov · [La economía cayó 0.7% en septiembre, reporta el Inegi](entradas/2026-11-23.md)
+- 22 nov · [Profeco: así puedes exigir que te respeten las promociones](entradas/2026-11-22.md)
 - 21 nov · [Walmart fue la tienda con más quejas de El Buen Fin 2026](entradas/2026-11-21.md)
 - 20 nov · [Analistas esperan cerrar 2026 con inflación de casi 4%](entradas/2026-11-20.md)
 - 19 nov · [Condusef sugiere ahorrar de 10% a 20% del aguinaldo](entradas/2026-11-19.md)
