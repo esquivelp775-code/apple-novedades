@@ -4,6 +4,7 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Diciembre 2026
 
+- 18 dic · [Banxico deja su tasa en 6.25% en su última decisión del año](entradas/2026-12-18.md)
 - 17 dic · [Banxico decide hoy su tasa, y se espera que la deje en 6.25%](entradas/2026-12-17.md)
 - 16 dic · [El dólar vuelve a acercarse a los 20 pesos](entradas/2026-12-16.md)
 - 15 dic · [Profeco vigilará precios en comercios del 16 al 31 de diciembre](entradas/2026-12-15.md)
@@ -11,6 +12,9 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Noviembre 2026
 
+- 27 nov · [El desempleo sube a 3% en octubre](entradas/2026-11-27.md)
+- 26 nov · [El peso abre en 19.59 por dólar en un día tranquilo](entradas/2026-11-26.md)
+- 25 nov · [El Black Friday no es solo en internet](entradas/2026-11-25.md)
 - 24 nov · [La inflación sube a 3.96% en la primera mitad de noviembre](entradas/2026-11-24.md)
 - 23 nov · [La economía cayó 0.7% en septiembre, reporta el Inegi](entradas/2026-11-23.md)
 - 22 nov · [Profeco: así puedes exigir que te respeten las promociones](entradas/2026-11-22.md)
