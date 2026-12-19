@@ -4,6 +4,7 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Diciembre 2026
 
+- 19 dic · [Hoy vence el plazo para pagar el aguinaldo](entradas/2026-12-19.md)
 - 18 dic · [Banxico deja su tasa en 6.25% en su última decisión del año](entradas/2026-12-18.md)
 - 17 dic · [Banxico decide hoy su tasa, y se espera que la deje en 6.25%](entradas/2026-12-17.md)
 - 16 dic · [El dólar vuelve a acercarse a los 20 pesos](entradas/2026-12-16.md)
@@ -12,6 +13,9 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Noviembre 2026
 
+- 30 nov · [Hoy es el Cyber Monday, con descuentos de hasta 67%](entradas/2026-11-30.md)
+- 29 nov · [La economía creció 3.3% en el tercer trimestre](entradas/2026-11-29.md)
+- 28 nov · [El peso pierde 2.66% en la semana](entradas/2026-11-28.md)
 - 27 nov · [El desempleo sube a 3% en octubre](entradas/2026-11-27.md)
 - 26 nov · [El peso abre en 19.59 por dólar en un día tranquilo](entradas/2026-11-26.md)
 - 25 nov · [El Black Friday no es solo en internet](entradas/2026-11-25.md)
