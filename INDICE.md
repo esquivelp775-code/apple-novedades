@@ -4,6 +4,7 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Diciembre 2026
 
+- 22 dic · [La manufactura pierde fuerza en noviembre](entradas/2026-12-22.md)
 - 21 dic · [La economía habría crecido 2.8% anual en noviembre](entradas/2026-12-21.md)
 - 20 dic · [El peso cierra arriba de 20 por dólar, su peor nivel en 20 meses](entradas/2026-12-20.md)
 - 19 dic · [Hoy vence el plazo para pagar el aguinaldo](entradas/2026-12-19.md)
@@ -12,6 +13,9 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 - 16 dic · [El dólar vuelve a acercarse a los 20 pesos](entradas/2026-12-16.md)
 - 15 dic · [Profeco vigilará precios en comercios del 16 al 31 de diciembre](entradas/2026-12-15.md)
 - 14 dic · [El salario mínimo sube 10.5% en enero de 2027](entradas/2026-12-14.md)
+- 9 dic · [La Fed sube su tasa y el dólar rebota a 19.85 pesos](entradas/2026-12-09.md)
+- 8 dic · [La inversión crece 7.8% anual en septiembre](entradas/2026-12-08.md)
+- 7 dic · [La confianza del consumidor cae por tercer mes seguido](entradas/2026-12-07.md)
 - 6 dic · [Cinco ideas para que el aguinaldo no se esfume en diciembre](entradas/2026-12-06.md)
 - 5 dic · [El peso suma tres semanas de pérdidas y cierra en 19.81](entradas/2026-12-05.md)
 - 4 dic · [El Buen Fin 2026 rompe récord con 241,500 millones en ventas](entradas/2026-12-04.md)
