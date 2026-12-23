@@ -4,6 +4,7 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Diciembre 2026
 
+- 23 dic · [La gasolina llega a Navidad sin estímulo fiscal](entradas/2026-12-23.md)
 - 22 dic · [La manufactura pierde fuerza en noviembre](entradas/2026-12-22.md)
 - 21 dic · [La economía habría crecido 2.8% anual en noviembre](entradas/2026-12-21.md)
 - 20 dic · [El peso cierra arriba de 20 por dólar, su peor nivel en 20 meses](entradas/2026-12-20.md)
@@ -13,6 +14,9 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 - 16 dic · [El dólar vuelve a acercarse a los 20 pesos](entradas/2026-12-16.md)
 - 15 dic · [Profeco vigilará precios en comercios del 16 al 31 de diciembre](entradas/2026-12-15.md)
 - 14 dic · [El salario mínimo sube 10.5% en enero de 2027](entradas/2026-12-14.md)
+- 12 dic · [Profeco: pagar con el celular puede hacer que gastes de más](entradas/2026-12-12.md)
+- 11 dic · [La actividad industrial crece 2.5% anual en octubre](entradas/2026-12-11.md)
+- 10 dic · [S&P mantiene la calificación de México en BBB, con perspectiva negativa](entradas/2026-12-10.md)
 - 9 dic · [La Fed sube su tasa y el dólar rebota a 19.85 pesos](entradas/2026-12-09.md)
 - 8 dic · [La inversión crece 7.8% anual en septiembre](entradas/2026-12-08.md)
 - 7 dic · [La confianza del consumidor cae por tercer mes seguido](entradas/2026-12-07.md)
