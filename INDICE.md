@@ -4,6 +4,7 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Diciembre 2026
 
+- 24 dic · [La inflación salta a 4.68% en la primera mitad de diciembre](entradas/2026-12-24.md)
 - 23 dic · [La gasolina llega a Navidad sin estímulo fiscal](entradas/2026-12-23.md)
 - 22 dic · [La manufactura pierde fuerza en noviembre](entradas/2026-12-22.md)
 - 21 dic · [La economía habría crecido 2.8% anual en noviembre](entradas/2026-12-21.md)
@@ -14,6 +15,7 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 - 16 dic · [El dólar vuelve a acercarse a los 20 pesos](entradas/2026-12-16.md)
 - 15 dic · [Profeco vigilará precios en comercios del 16 al 31 de diciembre](entradas/2026-12-15.md)
 - 14 dic · [El salario mínimo sube 10.5% en enero de 2027](entradas/2026-12-14.md)
+- 13 dic · [Cinco usos inteligentes del aguinaldo, según Banamex](entradas/2026-12-13.md)
 - 12 dic · [Profeco: pagar con el celular puede hacer que gastes de más](entradas/2026-12-12.md)
 - 11 dic · [La actividad industrial crece 2.5% anual en octubre](entradas/2026-12-11.md)
 - 10 dic · [S&P mantiene la calificación de México en BBB, con perspectiva negativa](entradas/2026-12-10.md)
