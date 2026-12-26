@@ -4,6 +4,7 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Diciembre 2026
 
+- 26 dic · [Los bancos vuelven a abrir el lunes 28, y 2027 trae ocho días de descanso obligatorio](entradas/2026-12-26.md)
 - 25 dic · [El desempleo sube a 2.8% en noviembre, y la informalidad a 55.4%](entradas/2026-12-25.md)
 - 24 dic · [La inflación salta a 4.68% en la primera mitad de diciembre](entradas/2026-12-24.md)
 - 23 dic · [La gasolina llega a Navidad sin estímulo fiscal](entradas/2026-12-23.md)
