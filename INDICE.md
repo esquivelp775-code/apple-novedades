@@ -4,6 +4,7 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Diciembre 2026
 
+- 27 dic · [El peso cierra la semana por debajo de 20 por dólar](entradas/2026-12-27.md)
 - 26 dic · [Los bancos vuelven a abrir el lunes 28, y 2027 trae ocho días de descanso obligatorio](entradas/2026-12-26.md)
 - 25 dic · [El desempleo sube a 2.8% en noviembre, y la informalidad a 55.4%](entradas/2026-12-25.md)
 - 24 dic · [La inflación salta a 4.68% en la primera mitad de diciembre](entradas/2026-12-24.md)
