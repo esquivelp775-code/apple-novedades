@@ -4,6 +4,7 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Diciembre 2026
 
+- 29 dic · [La gasolina paga más impuesto desde el 1 de enero](entradas/2026-12-29.md)
 - 28 dic · [La inflación seguiría arriba de la meta de Banxico en 2027](entradas/2026-12-28.md)
 - 27 dic · [El peso cierra la semana por debajo de 20 por dólar](entradas/2026-12-27.md)
 - 26 dic · [Los bancos vuelven a abrir el lunes 28, y 2027 trae ocho días de descanso obligatorio](entradas/2026-12-26.md)
