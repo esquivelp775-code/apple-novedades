@@ -2,6 +2,10 @@
 
 La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
+## Enero 2027
+
+- 1 ene · [Desde hoy, el salario mínimo es de 348.12 pesos diarios](entradas/2027-01-01.md)
+
 ## Diciembre 2026
 
 - 31 dic · [El peso cierra 2026 con una pérdida de 9.5% frente al dólar](entradas/2026-12-31.md)
