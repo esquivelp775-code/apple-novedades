@@ -4,6 +4,7 @@ La más nueva arriba. Cada línea: fecha, titular y enlace al archivo.
 
 ## Enero 2027
 
+- 2 ene · [Cinco pasos de Profeco y Condusef para la cuesta de enero](entradas/2027-01-02.md)
 - 1 ene · [Desde hoy, el salario mínimo es de 348.12 pesos diarios](entradas/2027-01-01.md)
 
 ## Diciembre 2026
